@@ -1,0 +1,27 @@
+services:
+  web:
+    image: nginx:alpine
+    container_name: wordpet-web
+    restart: always
+    ports:
+      - "16666:80"
+    environment:
+      TZ: Asia/Shanghai
+    volumes:
+      - ../web:/usr/share/nginx/html:ro
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - api
+
+  api:
+    image: node:20-alpine
+    container_name: wordpet-api
+    restart: always
+    environment:
+      TZ: Asia/Shanghai
+      DATA_DIR: /data
+      PORT: "3000"
+    volumes:
+      - ../server:/app
+      - ./data:/data
+    command: node /app/server.js

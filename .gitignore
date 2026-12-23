@@ -1,0 +1,14 @@
+# 依赖与本地数据
+node_modules/
+deploy/data/
+*.log
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.bak

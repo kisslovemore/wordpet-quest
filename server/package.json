@@ -1,0 +1,13 @@
+{
+  "name": "wordpet-quest-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WordPet Quest cloud-save API (zero dependencies)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
