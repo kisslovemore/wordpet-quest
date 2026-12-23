@@ -8,6 +8,24 @@
 班级 + 姓名 + 4 位密码  →  进岛  →  打怪答题  →  掉 XP  →  宠物进化  →  排行榜
 ```
 
+## 界面预览
+
+| 登录 | 大地图 |
+| --- | --- |
+| ![登录页](docs/screenshots/01-login.png) | ![大地图](docs/screenshots/02-map.png) |
+
+| 单元列表 | 出战准备 |
+| --- | --- |
+| ![单元列表](docs/screenshots/03-units.png) | ![出战准备](docs/screenshots/04-loadout.png) |
+
+| 答题战斗 | 答对判定 |
+| --- | --- |
+| ![答题战斗](docs/screenshots/05-battle.png) | ![答对判定](docs/screenshots/06-answer.png) |
+
+![排行榜](docs/screenshots/07-rank.png)
+
+> 截图取自一个新建的演示账号（角色「小雨」），所以进度是空的；实际玩起来地图上会点亮星星、解锁萌宠。
+
 ## 它解决什么问题
 
 传统背单词 App 的通病是「刷题感」太重，孩子打两关就不想点了。这个项目的做法是把练习塞进游戏循环里：
